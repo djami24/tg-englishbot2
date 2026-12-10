@@ -28,7 +28,8 @@
       "True / False / Not Given savollariga strategiya",
       "Scanning (kerakli ma'lumotni tez qidirish) texnikasi",
       "Noma'lum so'zlarni kontekstdan taxmin qilish",
-      "Yes / No / Not Given savollarining True/False/Not Given'dan farqi"
+      "Yes / No / Not Given savollarining True/False/Not Given'dan farqi",
+      "Summary Completion turidagi savollarga strategiya"
     ],
     "speaking_part1_topic": [
       "Imtihonchi bilan tabiiy ko'z aloqasi va tana tili"
